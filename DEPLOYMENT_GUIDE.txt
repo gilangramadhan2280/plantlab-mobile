@@ -1,0 +1,41 @@
+PLANTLAB MOBILE/WEB — VERSI 0.4
+=================================
+
+Aplikasi ini dapat dibuka melalui browser laptop/desktop dan smartphone.
+Jika dipasang pada hosting HTTPS, pengguna Android dapat menambahkan aplikasi
+ke layar utama (PWA). WebXR AR hanya bekerja pada perangkat/browser yang
+mendukung WebXR immersive-ar dan memerlukan HTTPS serta izin kamera.
+
+MENJALANKAN LOKAL
+1. Instal Node.js 20 atau lebih baru.
+2. Ekstrak ZIP.
+3. Buka terminal pada folder proyek.
+4. Jalankan: npm start
+5. Buka http://localhost:3000
+
+AI TUTOR
+- Tanpa OPENAI_API_KEY, aplikasi berjalan dalam mode demonstrasi.
+- Untuk AI generatif, tambahkan OPENAI_API_KEY sebagai environment variable
+  pada server hosting. Jangan masukkan API key ke index.html atau repositori.
+- OPENAI_MODEL dapat diatur sesuai model API yang tersedia pada akun Anda.
+
+DEPLOY KE INTERNET (RENDER)
+1. Buat repository GitHub baru bernama plantlab-mobile.
+2. Upload seluruh isi folder proyek ini ke repository, termasuk render.yaml.
+3. Masuk ke Render, pilih New > Blueprint, lalu hubungkan repository tersebut.
+4. Render membaca render.yaml dan membuat web service.
+5. Jika ingin AI generatif, isi OPENAI_API_KEY pada environment variables Render.
+   Ini opsional; tanpa API key, aplikasi tetap berjalan dalam mode demonstrasi.
+6. Tunggu deployment selesai. Render akan memberikan alamat HTTPS aktual.
+7. Buka alamat HTTPS dari laptop atau HP Android.
+8. Di Chrome Android, pilih menu ⋮ > Tambahkan ke Layar utama / Install app.
+
+CATATAN
+- URL publik belum dibuat. Deployment memerlukan akun hosting/repository dan
+  otorisasi pemilik; paket ini hanya menyiapkan konfigurasi deployment.
+- Layanan hosting gratis dapat memiliki batas penggunaan atau jeda saat tidak aktif.
+- AR memerlukan perangkat yang mendukung WebXR immersive-ar; jika tidak didukung,
+  gunakan mode 3D biasa. Tidak semua HP Android/browser kompatibel.
+- AI generatif memerlukan API key valid dan dapat menimbulkan biaya API.
+- Model 3D dan simulasi faktor lingkungan bersifat konseptual; materi botani
+  tetap perlu divalidasi sebelum digunakan sebagai bahan ajar.

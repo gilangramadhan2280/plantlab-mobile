@@ -1,0 +1,12 @@
+{
+  "name": "plantlab-mobile-learning",
+  "version": "0.4.0",
+  "private": true,
+  "description": "PlantLab v0.4: interactive meristem anatomy, cell division animation, primary/secondary growth, assessment history and mobile web app",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

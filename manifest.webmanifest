@@ -1,0 +1,9 @@
+{
+  "name": "PlantLab - Pertumbuhan Tumbuhan",
+  "short_name": "PlantLab",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f7ef",
+  "theme_color": "#123d2c",
+  "description": "Media pembelajaran interaktif Struktur dan Perkembangan Tumbuhan."
+}

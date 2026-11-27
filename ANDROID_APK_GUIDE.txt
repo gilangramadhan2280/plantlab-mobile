@@ -1,0 +1,25 @@
+PLANTLAB v0.4 — PANDUAN APK ANDROID
+====================================
+
+Aplikasi web ini sudah responsif untuk browser HP dan desktop. Untuk membuat
+APK Android, diperlukan Android Studio, Android SDK, JDK, dan proses build
+pada komputer pengembang.
+
+Cara membungkus sebagai aplikasi Android menggunakan Capacitor:
+1. Instal Node.js 20+, Android Studio, dan Android SDK.
+2. Di folder proyek jalankan:
+   npm install @capacitor/core @capacitor/cli
+   npx cap init PlantLab com.plantlab.mobile --web-dir .
+   npx cap add android
+   npx cap sync android
+   npx cap open android
+3. Di Android Studio pilih Build > Build Bundle(s) / APK(s) > Build APK(s).
+4. APK debug akan dibuat pada folder android/app/build/outputs/apk/debug/.
+
+Catatan:
+- Langkah ini belum menghasilkan APK pada paket ZIP ini; build perlu dilakukan
+  di komputer dengan Android Studio/SDK.
+- Jika AI Tutor memakai server, alamat server publik harus dikonfigurasi untuk
+  aplikasi Android. Jangan menyimpan API key di aplikasi klien.
+- WebXR AR dapat memiliki dukungan berbeda pada WebView Android. Uji AR melalui
+  Chrome HTTPS pada perangkat yang mendukung WebXR/ARCore.
