@@ -1,0 +1,25 @@
+/* PlantLab v0.5 enhancement layer */
+#atlas .atlas-intro{background:linear-gradient(135deg,#eaf5e7,#f8fbf5);border:1px solid #d7e8d2;border-radius:18px;padding:16px;margin-bottom:14px}
+#atlas .atlas-grid{display:grid;grid-template-columns:1fr;gap:14px}
+#atlas .atlas-viewer{position:relative;background:radial-gradient(circle at 50% 35%,#f5faef,#dcebd7);border:1px solid #d6e4d1;border-radius:16px;overflow:hidden;min-height:300px}
+#atlas-canvas{width:100%;height:300px;display:block;touch-action:pan-y}
+#atlas .atlas-viewer-note{position:absolute;left:10px;bottom:8px;font-size:11px;color:#526750;background:#ffffffd9;padding:5px 8px;border-radius:8px}
+#atlas .atlas-controls{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+#atlas .atlas-controls button,#atlas .atlas-choice{border:1px solid #cdddc9;background:#fff;color:#294b36;border-radius:999px;padding:9px 13px;font-weight:600;cursor:pointer}
+#atlas .atlas-controls button:focus-visible,#atlas .atlas-choice:focus-visible{outline:3px solid #8ab77e;outline-offset:2px}
+#atlas .atlas-controls button.primary{background:#326b43;color:#fff;border-color:#326b43}
+#atlas .atlas-select{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin:12px 0}
+#atlas .atlas-choice.active{background:#326b43;color:#fff;border-color:#326b43}
+#atlas .atlas-explain{background:#f7faf5;border:1px solid #e0e9dc;border-radius:14px;padding:14px;margin-top:12px}
+#atlas .atlas-explain h3{margin:0 0 6px}
+#atlas .atlas-legend{display:flex;gap:12px;flex-wrap:wrap;font-size:11px;color:#526750;margin-top:9px}
+#atlas .atlas-dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px}
+#atlas .atlas-quiz-q{font-weight:650;line-height:1.5}
+#atlas .atlas-answer{display:block;width:100%;text-align:left;padding:11px 12px;border:1px solid #dce6d8;border-radius:11px;background:white;margin:7px 0;color:#263a2c;cursor:pointer}
+#atlas .atlas-answer.correct{border-color:#3b8a4b;background:#edf7e9}
+#atlas .atlas-answer.wrong{border-color:#c77753;background:#fff1e9}
+#atlas .atlas-feedback{padding:10px 12px;border-radius:10px;background:#f1f6ef;margin-top:10px;font-size:13px;line-height:1.5}
+#atlas .atlas-progress{height:8px;background:#e4ece1;border-radius:20px;overflow:hidden}
+#atlas .atlas-progress span{display:block;height:100%;width:0;background:#4b9659;transition:width .2s}
+#atlas .atlas-small{font-size:12px;color:#647366;line-height:1.55}
+@media(min-width:760px){#atlas .atlas-grid{grid-template-columns:minmax(0,1.15fr) minmax(260px,.85fr)}#atlas-canvas{height:360px}#atlas .atlas-viewer{min-height:360px}}
